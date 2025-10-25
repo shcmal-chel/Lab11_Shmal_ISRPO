@@ -1,0 +1,10 @@
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\bin\Debug\Lab_11_Stopwatch.exe.config
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\bin\Debug\Lab_11_Stopwatch.exe
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\bin\Debug\Lab_11_Stopwatch.pdb
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.csproj.AssemblyReference.cache
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.Form1.resources
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.Properties.Resources.resources
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.csproj.GenerateResource.cache
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.csproj.CoreCompileInputs.cache
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.exe
+D:\Колледж\ИСРПО\Lab_11_Stopwatch\obj\Debug\Lab_11_Stopwatch.pdb

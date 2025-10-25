@@ -1,0 +1,10 @@
+D:\Колледж\ИСРПО\Lab_11\bin\Debug\Lab_11.exe.config
+D:\Колледж\ИСРПО\Lab_11\bin\Debug\Lab_11.exe
+D:\Колледж\ИСРПО\Lab_11\bin\Debug\Lab_11.pdb
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.csproj.AssemblyReference.cache
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.Form1.resources
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.Properties.Resources.resources
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.csproj.GenerateResource.cache
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.csproj.CoreCompileInputs.cache
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.exe
+D:\Колледж\ИСРПО\Lab_11\obj\Debug\Lab_11.pdb

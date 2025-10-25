@@ -1,0 +1,10 @@
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\bin\Debug\Lab_11_Imagy_gallery.exe.config
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\bin\Debug\Lab_11_Imagy_gallery.exe
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\bin\Debug\Lab_11_Imagy_gallery.pdb
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.csproj.AssemblyReference.cache
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.Form1.resources
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.Properties.Resources.resources
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.csproj.GenerateResource.cache
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.csproj.CoreCompileInputs.cache
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.exe
+D:\Колледж\ИСРПО\Lab_11_Imagy_gallery\obj\Debug\Lab_11_Imagy_gallery.pdb
